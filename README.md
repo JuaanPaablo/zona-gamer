@@ -60,6 +60,31 @@ shared/          # Tipos compartidos entre client y server
 - React Router 6
 - Vitest
 
+## 🚀 Despliegue
+
+### Vercel (Recomendado)
+
+1. **Instala Vercel CLI** (opcional, también puedes usar la interfaz web):
+   ```bash
+   npm i -g vercel
+   ```
+
+2. **Despliega el proyecto**:
+   ```bash
+   vercel
+   ```
+   
+   O conecta tu repositorio de GitHub directamente desde [vercel.com](https://vercel.com)
+
+3. **Configuración automática**:
+   - Vercel detectará automáticamente el `vercel.json`
+   - El build se ejecutará automáticamente
+   - Las rutas API estarán disponibles en `/api/*`
+
+### Netlify
+
+El proyecto también está configurado para Netlify. Simplemente conecta tu repositorio desde [netlify.com](https://netlify.com)
+
 ## 📝 Licencia
 
 Este proyecto es privado.
