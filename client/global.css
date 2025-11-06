@@ -1,0 +1,139 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme - Dark Gamer Aesthetic
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    /* Dark backgrounds */
+    --background: 220 14% 8%;
+    --foreground: 210 40% 98%;
+
+    /* Card styling */
+    --card: 220 13% 14%;
+    --card-foreground: 210 40% 98%;
+
+    /* Popover styling */
+    --popover: 220 13% 14%;
+    --popover-foreground: 210 40% 98%;
+
+    /* Primary - Neon Red/Orange CTA */
+    --primary: 0 100% 50%;
+    --primary-foreground: 220 14% 8%;
+
+    /* Secondary - Dark Gray */
+    --secondary: 220 13% 18%;
+    --secondary-foreground: 210 40% 98%;
+
+    /* Muted colors */
+    --muted: 220 12% 25%;
+    --muted-foreground: 210 13% 65%;
+
+    /* Accent - Neon Cyan */
+    --accent: 180 100% 50%;
+    --accent-foreground: 220 14% 8%;
+
+    /* Destructive */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Borders and inputs */
+    --border: 220 12% 25%;
+    --input: 220 13% 14%;
+    --ring: 0 100% 50%;
+
+    --radius: 0.5rem;
+
+    /* Neon colors */
+    --neon-red: 0 100% 50%;
+    --neon-orange: 25 100% 50%;
+    --neon-cyan: 180 100% 50%;
+    --neon-purple: 280 100% 50%;
+
+    /* Sidebar */
+    --sidebar-background: 220 14% 8%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 0 100% 50%;
+    --sidebar-primary-foreground: 220 14% 8%;
+    --sidebar-accent: 180 100% 50%;
+    --sidebar-accent-foreground: 220 14% 8%;
+    --sidebar-border: 220 12% 25%;
+    --sidebar-ring: 0 100% 50%;
+  }
+
+  .dark {
+    --background: 220 14% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 13% 14%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 13% 14%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 0 100% 50%;
+    --primary-foreground: 220 14% 8%;
+
+    --secondary: 220 13% 18%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 12% 25%;
+    --muted-foreground: 210 13% 65%;
+
+    --accent: 180 100% 50%;
+    --accent-foreground: 220 14% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 12% 25%;
+    --input: 220 13% 14%;
+    --ring: 0 100% 50%;
+
+    --sidebar-background: 220 14% 8%;
+    --sidebar-foreground: 210 40% 98%;
+    --sidebar-primary: 0 100% 50%;
+    --sidebar-primary-foreground: 220 14% 8%;
+    --sidebar-accent: 180 100% 50%;
+    --sidebar-accent-foreground: 220 14% 8%;
+    --sidebar-border: 220 12% 25%;
+    --sidebar-ring: 0 100% 50%;
+
+    --neon-red: 0 100% 50%;
+    --neon-orange: 25 100% 50%;
+    --neon-cyan: 180 100% 50%;
+    --neon-purple: 280 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply dark;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    white-space: pre;
+  }
+}
